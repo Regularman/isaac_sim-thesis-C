@@ -4,8 +4,7 @@
 
 1. Create virtual python environment https://isaac-sim.github.io/IsaacLab/main/source/setup/quickstart.html
 2. run `./isaaclab.sh -p pip install skrl` to install the skrl package in the virtual python package
-3. replace the skrl code with the package sent in the thesis group-chat. The reason being that I have editted this skrl package to add an lstm_eval funciton to runner. 
-4. install other dependencies such as gymnasium and pytorch
+3. install other dependencies such as gymnasium and pytorch
 
 ## IsaacSim Environment
 
